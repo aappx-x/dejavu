@@ -1,0 +1,120 @@
+{
+  "dataset": {
+    "sample": {
+      "raw": 39,
+      "invalid": 0,
+      "duplicates": 0,
+      "retained": 39,
+      "unique_texts": 108,
+      "test_overlap": {
+        "text": 48,
+        "wikidata": 48
+      }
+    },
+    "dev": {
+      "raw": 200,
+      "invalid": 0,
+      "duplicates": 0,
+      "retained": 200,
+      "unique_texts": 479,
+      "test_overlap": {
+        "text": 164,
+        "wikidata": 164
+      }
+    },
+    "test": {
+      "raw": 400,
+      "invalid": 0,
+      "duplicates": 0,
+      "retained": 400,
+      "unique_texts": 848
+    },
+    "fit": {
+      "retained": 22,
+      "excluded_for_test_overlap": 178
+    }
+  },
+  "test_positive_labels": 208,
+  "tfidf": {
+    "accuracy": 0.5475,
+    "wins": 219,
+    "ties": 0
+  },
+  "minilm": {
+    "accuracy": 0.595,
+    "wins": 238,
+    "ties": 0
+  },
+  "structure_dtw": {
+    "accuracy": 0.5125,
+    "wins": 205,
+    "ties": 0
+  },
+  "constrained": {
+    "accuracy": 0.5125,
+    "wins": 205,
+    "ties": 0
+  },
+  "positionwise": {
+    "accuracy": 0.5175,
+    "wins": 207,
+    "ties": 0
+  },
+  "emotion_only": {
+    "accuracy": 0.52,
+    "wins": 208,
+    "ties": 0
+  },
+  "transition_only": {
+    "accuracy": 0.4975,
+    "wins": 199,
+    "ties": 0
+  },
+  "hybrid": {
+    "accuracy": 0.58,
+    "wins": 232,
+    "ties": 0
+  },
+  "equal_weight_late_fusion": {
+    "accuracy": 0.55,
+    "wins": 220,
+    "ties": 0
+  },
+  "learned_hybrid": {
+    "accuracy": 0.54,
+    "wins": 216,
+    "ties": 0
+  },
+  "learned_coefficients": {
+    "minilm": 0.23098554242930347,
+    "emotion": 0.6640763314937508,
+    "transition": 0.23033826678261327
+  },
+  "diagnostics": {
+    "reorder": {
+      "examples": 20,
+      "mean_distances": {
+        "minilm": 0.005313102140473214,
+        "structure_dtw": 0.7135959384562299,
+        "constrained": 0.7135959384562299,
+        "positionwise": 0.6700420607837521,
+        "emotion_only": 0.9642755238649974,
+        "transition_only": 0.3151281739416577
+      },
+      "seed": 42
+    },
+    "rename": {
+      "examples": 8,
+      "mean_distances": {
+        "minilm": 0.15533630287435146,
+        "structure_dtw": 0.08428065867988885,
+        "constrained": 0.08428065867988885,
+        "positionwise": 0.07624510169256678,
+        "emotion_only": 0.10617350522217395,
+        "transition_only": 0.06238781213760376
+      }
+    }
+  },
+  "evaluation_seconds": 2.539,
+  "seconds": 8.223
+}

@@ -1,0 +1,35 @@
+{
+  "sample": {
+    "raw": 39,
+    "invalid": 0,
+    "duplicates": 0,
+    "retained": 39,
+    "unique_texts": 108,
+    "test_overlap": {
+      "text": 48,
+      "wikidata": 48
+    }
+  },
+  "dev": {
+    "raw": 200,
+    "invalid": 0,
+    "duplicates": 0,
+    "retained": 200,
+    "unique_texts": 479,
+    "test_overlap": {
+      "text": 164,
+      "wikidata": 164
+    }
+  },
+  "test": {
+    "raw": 400,
+    "invalid": 0,
+    "duplicates": 0,
+    "retained": 400,
+    "unique_texts": 848
+  },
+  "fit": {
+    "retained": 22,
+    "excluded_for_test_overlap": 178
+  }
+}
